@@ -8,4 +8,4 @@ We utilise a serverless architecture for this website to optimise costs and redu
 ![Proposed technical architecture](https://drive.google.com/file/d/1L8UlIp9x91eeSUVWqbDS80WllH4rd1QC/view?usp=sharing)
 
 ## Data dictionary
-! [[Proposed data dictionary](https://entuedu-my.sharepoint.com/:x:/g/personal/c200176_e_ntu_edu_sg/Eeyl0NxpL1NFimT_9mAmPAcBWUtcp4iJgwEMTUMDaIGWRw?e=kI8jgQ)] 
+[Proposed data dictionary](https://entuedu-my.sharepoint.com/:x:/g/personal/c200176_e_ntu_edu_sg/Eeyl0NxpL1NFimT_9mAmPAcBWUtcp4iJgwEMTUMDaIGWRw?e=kI8jgQ)
